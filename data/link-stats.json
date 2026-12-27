@@ -228,9 +228,9 @@
           "avg": 47.23333333333333
         },
         "weekend-21": {
-          "sum": 98.5,
-          "count": 2,
-          "avg": 49.25
+          "sum": 140.5,
+          "count": 3,
+          "avg": 46.833333333333336
         },
         "weekend-01": {
           "sum": 55.4,
@@ -238,8 +238,8 @@
           "avg": 55.4
         }
       },
-      "lastSpeed": 53.2,
-      "lastUpdated": "2026-12-27T06:12:37Z"
+      "lastSpeed": 42,
+      "lastUpdated": "2026-12-27T13:45:59Z"
     },
     "VQKWL40": {
       "buckets": {
@@ -474,9 +474,9 @@
           "avg": 48.65
         },
         "weekend-21": {
-          "sum": 98.6,
-          "count": 2,
-          "avg": 49.3
+          "sum": 140.8,
+          "count": 3,
+          "avg": 46.93333333333334
         },
         "weekend-01": {
           "sum": 53.666666666666664,
@@ -484,8 +484,8 @@
           "avg": 53.666666666666664
         }
       },
-      "lastSpeed": 43.8,
-      "lastUpdated": "2026-12-27T06:12:37Z"
+      "lastSpeed": 42.2,
+      "lastUpdated": "2026-12-27T13:45:59Z"
     },
     "VQKWL60": {
       "buckets": {
@@ -715,13 +715,13 @@
           "avg": 46
         },
         "weekend-21": {
-          "sum": 65.75,
-          "count": 2,
-          "avg": 32.875
+          "sum": 110,
+          "count": 3,
+          "avg": 36.666666666666664
         }
       },
-      "lastSpeed": 40.5,
-      "lastUpdated": "2026-12-27T06:12:37Z"
+      "lastSpeed": 44.25,
+      "lastUpdated": "2026-12-27T13:45:59Z"
     },
     "VQKWL61": {
       "buckets": {
@@ -956,9 +956,9 @@
           "avg": 43.666666666666664
         },
         "weekend-21": {
-          "sum": 88.75,
-          "count": 2,
-          "avg": 44.375
+          "sum": 130.5,
+          "count": 3,
+          "avg": 43.5
         },
         "weekend-01": {
           "sum": 45,
@@ -966,8 +966,8 @@
           "avg": 45
         }
       },
-      "lastSpeed": 40.666666666666664,
-      "lastUpdated": "2026-12-27T06:12:37Z"
+      "lastSpeed": 41.75,
+      "lastUpdated": "2026-12-27T13:45:59Z"
     },
     "VSQYA00": {
       "buckets": {
@@ -1202,9 +1202,9 @@
           "avg": 24
         },
         "weekend-21": {
-          "sum": 17,
-          "count": 1,
-          "avg": 17
+          "sum": 47.5,
+          "count": 2,
+          "avg": 23.75
         },
         "weekend-01": {
           "sum": 6,
@@ -1212,8 +1212,8 @@
           "avg": 6
         }
       },
-      "lastSpeed": 27.5,
-      "lastUpdated": "2026-12-27T06:12:37Z"
+      "lastSpeed": 30.5,
+      "lastUpdated": "2026-12-27T13:45:59Z"
     },
     "VQEUU60": {
       "buckets": {
@@ -1393,9 +1393,9 @@
           "avg": 54.25
         },
         "weekend-21": {
-          "sum": 112.75,
-          "count": 2,
-          "avg": 56.375
+          "sum": 162.08333333333334,
+          "count": 3,
+          "avg": 54.02777777777778
         },
         "weekend-10": {
           "sum": 166.08333333333334,
@@ -1443,8 +1443,8 @@
           "avg": 48.75
         }
       },
-      "lastSpeed": 48.75,
-      "lastUpdated": "2026-12-27T06:12:37Z"
+      "lastSpeed": 49.333333333333336,
+      "lastUpdated": "2026-12-27T13:45:59Z"
     },
     "VRGUF00": {
       "buckets": {
@@ -1654,9 +1654,9 @@
           "avg": 40.625
         },
         "weekend-21": {
-          "sum": 78.58333333333334,
-          "count": 2,
-          "avg": 39.29166666666667
+          "sum": 126.83333333333334,
+          "count": 3,
+          "avg": 42.27777777777778
         },
         "weekend-10": {
           "sum": 141.25,
@@ -1684,9 +1684,9 @@
           "avg": 43.75
         }
       },
-      "lastSpeed": 43.75,
-      "lastUpdated": "2026-12-27T06:12:37Z"
+      "lastSpeed": 48.25,
+      "lastUpdated": "2026-12-27T13:45:59Z"
     }
   },
-  "updatedAt": "2026-12-27T06:12:37Z"
+  "updatedAt": "2026-12-27T13:45:59Z"
 }
