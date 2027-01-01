@@ -625,9 +625,9 @@
           "avg": 42.416666666666664
         },
         "weekend-04": {
-          "sum": 97.16666666666666,
-          "count": 2,
-          "avg": 48.58333333333333
+          "sum": 138.16666666666666,
+          "count": 3,
+          "avg": 46.05555555555555
         },
         "weekend-05": {
           "sum": 73,
@@ -720,8 +720,8 @@
           "avg": 36.666666666666664
         }
       },
-      "lastSpeed": 42.25,
-      "lastUpdated": "2027-01-01T12:00:14Z"
+      "lastSpeed": 41,
+      "lastUpdated": "2027-01-01T20:12:24Z"
     },
     "VQKWL61": {
       "buckets": {
@@ -861,9 +861,9 @@
           "avg": 43.861111111111114
         },
         "weekend-04": {
-          "sum": 146,
-          "count": 3,
-          "avg": 48.666666666666664
+          "sum": 193,
+          "count": 4,
+          "avg": 48.25
         },
         "weekend-05": {
           "sum": 260.1666666666667,
@@ -966,8 +966,8 @@
           "avg": 45
         }
       },
-      "lastSpeed": 45,
-      "lastUpdated": "2027-01-01T12:00:14Z"
+      "lastSpeed": 47,
+      "lastUpdated": "2027-01-01T20:12:24Z"
     },
     "VSQYA00": {
       "buckets": {
@@ -1102,9 +1102,9 @@
           "avg": 21.166666666666668
         },
         "weekend-04": {
-          "sum": 80,
-          "count": 4,
-          "avg": 20
+          "sum": 86,
+          "count": 5,
+          "avg": 17.2
         },
         "weekend-05": {
           "sum": 95,
@@ -1212,8 +1212,8 @@
           "avg": 6
         }
       },
-      "lastSpeed": 37,
-      "lastUpdated": "2027-01-01T12:00:14Z"
+      "lastSpeed": 6,
+      "lastUpdated": "2027-01-01T20:12:24Z"
     },
     "VQEUU60": {
       "buckets": {
@@ -1669,9 +1669,9 @@
           "avg": 41
         },
         "weekend-04": {
-          "sum": 89,
-          "count": 2,
-          "avg": 44.5
+          "sum": 139,
+          "count": 3,
+          "avg": 46.333333333333336
         },
         "weekend-08": {
           "sum": 42.75,
@@ -1684,9 +1684,9 @@
           "avg": 43.75
         }
       },
-      "lastSpeed": 49.5,
-      "lastUpdated": "2027-01-01T12:00:14Z"
+      "lastSpeed": 50,
+      "lastUpdated": "2027-01-01T20:12:24Z"
     }
   },
-  "updatedAt": "2027-01-01T12:00:14Z"
+  "updatedAt": "2027-01-01T20:12:24Z"
 }
